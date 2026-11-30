@@ -43,14 +43,15 @@ Guided Navigations Objects <strong class="rfc">should</strong> include one or mo
 
 | Name | Description | Format |
 | ---- | ----------- | ------ |
-| `role`     | Convey the structural semantics of a publication | Array of [roles](#4-roles) |
 | `audioref` | References an audio resource or a fragment of it. | URI reference |
+| `children` | Items that are children of the containing Guided Navigation Object. | Guided Navigation Objects |
+| `description`  | Accessible description, as defined by [Accessible Name and Description Computation 1.2](https://www.w3.org/TR/accname-1.2/). | String |
 | `imgref` | References an image or a fragment of it. | URI reference |
+| `name`  | Accessible name, as defined by [Accessible Name and Description Computation 1.2](https://www.w3.org/TR/accname-1.2/). | String |
 | `text`  | Textual equivalent of the resources or fragment of the resources referenced by the current Guided Navigation Object. | String or Text Object |
 | `textref`  | References a textual resource or a fragment of it. | URI reference |
 | `videoref`  | References a video resource or a fragment of it. | URI reference |
-| `children` | Items that are children of the containing Guided Navigation Object. | Guided Navigation Objects |
-
+| `role`     | Convey the structural semantics of a publication | Array of [roles](#4-roles) |
 
 ## 2. Relationship to the Readium Web Publication Manifest
 
@@ -134,7 +135,7 @@ Roles <strong class="rfc">should</strong> be used by reading applications to imp
     "text": {
       "plain": "The SSML standard is defined by the W3C.",
       "language": "en",
-      "ssml": "The <say-as interpret-as=\"characters\">SSML</say-as> standard <break time=\"1s\"/>is defined by the<sub alias=\"World Wide Web Consortium\">W3C</sub>."
+      "ssml": "The <say-as interpret-as=\"characters\">SSML</say-as> standard <break time=\"1s\"/>is defined by the <sub alias=\"World Wide Web Consortium\">W3C</sub>."
     }
 }
 ```
@@ -144,7 +145,6 @@ Roles <strong class="rfc">should</strong> be used by reading applications to imp
 The following JSON Schemas are available under version control: 
 
 - Guided Navigation Document: <https://github.com/readium/guided-navigation/blob/master/schema/document.schema.json>
-- Guided Navigation Object: <https://github.com/readium/guided-navigation/blob/master/schema/object.schema.json>
 
 For the purpose of validating a Readium Guided Navigation Document, use the following JSON Schema resource: 
 
@@ -215,87 +215,4 @@ The following examples are also available to illustrate how other types of publi
     }
   ]
 }
-```
-
-## Appendix C - Potential additions
-
-### Potential format for `description`
-
-| Name | Description | Format |
-| ---- | ----------- | ------ |
-| `description` | Text, audio or image description for the current Guided Navigation Object. | Guided Navigation Object without `children` |
-
-*Example: Audio and text description for an image*
-
-```json
-{
-  "role": ["panel"],
-  "imgref": "page10.jpg#xywh=percent:10,10,60,40",
-  "description": {
-    "text": "A cowboy is looking at the city as the sun sets into the horizon.",
-    "audioref": "description.mp3t=0,5"
-  },
-  "children": [
-    {
-      "role": ["speechBubble"],
-      "imgref": "page10.jpg#xywh=percent:10,10,20,20",
-      "text": "This is a dialogue in a speech bubble."
-    }
-  ]
-}
-```
-
-### Potential format for `multipleImages`
-
-> [!NOTE]
-> This is under discussion at:
-> 
-> - How should we handle references to multiple images? <https://github.com/readium/guided-navigation/discussions/9>
-> 
-> References:
->  
-> * [EPUB Region-Based Navigation 1.0](https://idpf.org/epub/renditions/region-nav/#sec-3.5.2)
-> * [Example](https://idpf.org/epub/renditions/region-nav/#app-a.2)
-
-| Name | Description | Format |
-| ---- | ----------- | ------ |
-| `multipleImages` | Two or more references to images or regions of different images. | Array of URI |
-
-*Example: Two page spread that contains a panel across the entire spread*
-
-```json
-{
-  "role": ["spread"],
-  "multipleImages": [
-    "page2.jpg", 
-    "page3.jpg"
-  ]
-  "children": [
-    {
-      "role": ["panel"]
-      "multipleImages": [
-        "page2.jpg#xywh=percent:0,0,100,20",
-        "page3.jpg#xywh=percent:0,0,100,20"
-      ]
-    }
-  ]
-}
-```
-
-### Potential format for `character`
-
-
-| Name | Description | Format |
-| ---- | ----------- | ------ |
-| `character` | Identifies one or more character present in a given Guided Navigation object. | Array of strings |
-
-*Example: Characters present in the panel of a comicbook*
-
-```json
-{
-  "role": ["panel"],
-  "imgref": "page10.jpg#xywh=percent:10,10,60,40",
-  "description": "Emily marche seule, elle semble perdue dans ses pensées. Derrière elle, deux policiers la suivent du regard et échangent à son propos.",
-  "character": ["Emily", "Premier policier", "Deuxième policier"]
-}  
 ```
