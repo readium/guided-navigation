@@ -45,9 +45,11 @@ Guided Navigations Objects <strong class="rfc">should</strong> include one or mo
 | ---- | ----------- | ------ |
 | `audioref` | References an audio resource or a fragment of it. | URI reference |
 | `children` | Items that are children of the containing Guided Navigation Object. | Guided Navigation Objects |
+| `colspan` | Number of columns spanned by a `cell`, `columnheader` or `rowheader`, mirroring HTML's `colspan` attribute. Defaults to 1 and must not be present on any other role. | Integer (≥ 1) |
 | `description`  | Accessible description, as defined by [Accessible Name and Description Computation 1.2](https://www.w3.org/TR/accname-1.2/). | String |
 | `imgref` | References an image or a fragment of it. | URI reference |
 | `name`  | Accessible name, as defined by [Accessible Name and Description Computation 1.2](https://www.w3.org/TR/accname-1.2/). | String |
+| `rowspan` | Number of rows spanned by a `cell`, `columnheader` or `rowheader`, mirroring HTML's `rowspan` attribute. Defaults to 1 and must not be present on any other role. | Integer (≥ 1) |
 | `text`  | Textual equivalent of the resources or fragment of the resources referenced by the current Guided Navigation Object. | String or Text Object |
 | `textref`  | References a textual resource or a fragment of it. | URI reference |
 | `videoref`  | References a video resource or a fragment of it. | URI reference |
