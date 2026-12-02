@@ -35,8 +35,8 @@ A Guided Navigation Document <strong class="rfc">must</strong> be identified usi
 
 Each Guided Navigation Object <strong class="rfc">must</strong> either contain:
 
-- a `children` object containg at least one Guided Navigation Object
-- or one or more of the following properties: `audioref`, `imgref` `text`, `textref` or `videoref`
+- a `children` object containing at least one Guided Navigation Object
+- or one or more of the following properties: `audioref`, `imgref`, `text`, `textref` or `videoref`
 
 Guided Navigations Objects <strong class="rfc">should</strong> include one or more values for `role`.
 
@@ -51,7 +51,7 @@ Guided Navigations Objects <strong class="rfc">should</strong> include one or mo
 | `text`  | Textual equivalent of the resources or fragment of the resources referenced by the current Guided Navigation Object. | String or Text Object |
 | `textref`  | References a textual resource or a fragment of it. | URI reference |
 | `videoref`  | References a video resource or a fragment of it. | URI reference |
-| `role`     | Convey the structural semantics of a publication | Array of [roles](#4-roles) |
+| `role`     | Convey the structural semantics of a publication | Array of [roles](#3-roles) |
 
 ## 2. Relationship to the Readium Web Publication Manifest
 

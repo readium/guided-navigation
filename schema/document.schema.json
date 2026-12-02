@@ -51,7 +51,7 @@
         "children": {
           "type": "array",
           "items": {
-            "$ref": "object.schema.json"
+            "$ref": "#/$defs/object"
           },
           "minItems": 1
         },

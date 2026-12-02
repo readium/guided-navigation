@@ -143,7 +143,7 @@
         {
           "role": ["description"],
           "audioref": "audio/page2-panel5-description.mp3",
-          "text": "A dark tornado lies in front of them, as thunder strikes mere meters away from the broom."
+          "text": "A dark tornado lies in front of them, as thunder strikes mere meters away from the broom. Pepper shouts as she loses control."
         },
         {
           "role": ["bubble"],
@@ -205,10 +205,6 @@
       "imgref": "page4.jpg#xywh=41,12,449,326",
       "role": ["panel"],
       "character": ["Pepper", "Monster"],
-      "description": {
-        "audioref": "audio/page4-panel1-description.mp3",
-        "text": "Pepper stares into the monster's eyes, mimicking Cayenne with a wheat straw in her hand."
-      },
       "children": [
         {
           "role": ["description"],
@@ -225,7 +221,7 @@
       ]
     },
     {
-      "imgref": "page4.jpgl#xywh=503,12,449,326",
+      "imgref": "page4.jpg#xywh=503,12,449,326",
       "role": ["panel"],
       "character": ["Monster"],
       "children": [
@@ -248,6 +244,7 @@
         },
         {
           "role": ["bubble"],
+          "imgref": "page4.jpg#xywh=46,367,447,123",
           "character": ["Pepper", "Cayenne"],
           "text": "\"A good dark stare is worth a dozen useless curses! ... Stare them down. Dominate them!\"",
           "audioref": "audio/page4-panel3-bubble.mp3"
@@ -281,7 +278,7 @@
       ]
     },
     {
-      "imgref": "page5.jpgxywh=41,12,910,293",
+      "imgref": "page5.jpg#xywh=41,12,910,293",
       "role": ["panel"],
       "children": [
         {
@@ -399,6 +396,7 @@
     },
     {
       "imgref": "page6.jpg#xywh=41,912,910,421",
+      "role": ["panel"],
       "character": ["Pepper", "Carrot", "Shichimi", "Two-tailed fox companion"],
       "children": [
         {
