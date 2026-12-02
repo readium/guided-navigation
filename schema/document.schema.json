@@ -55,8 +55,8 @@
           },
           "minItems": 1
         },
-        "description": {
-          "type": "name"
+        "name": {
+          "type": "string"
         },
         "description": {
           "type": "string"
