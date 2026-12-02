@@ -1,92 +1,103 @@
 {
   "guided": [
     {
-      "imgref": "page1.jpg#xywh=percent:4.1,4.1,91.8,44.5",
+      "imgref": "page1.jpg#xywh=41,12,910,654",
       "role": ["panel"],
       "character": ["Pepper", "Carrot", "Cayenne", "Cumin", "Thyme"],
-      "description": {
-        "audioref": "audio/page1-panel1-description.mp3",
-        "text": "Pepper walks away from the house of the witches of Chaosah with a heavy backpack on her shoulders and Carrot attached to her leg. In the background, the three witches are standing on the front porch, looking sadly at Pepper."
-      }
-    },
-    {
-      "imgref": "page1.jpg#xywh=percent:4.1,50.3,30.0,21.5",
-      "role": ["panel"],
-      "character": ["Cumin"],
-      "description": {
-        "audioref": "audio/page1-panel2-description.mp3",
-        "text": "Cumin looks sadder than the rest of the witches and shakily addresses Pepper."
-      },
       "children": [
         {
-          "role": ["speechBubble"],
-          "text": "But Pepper… Come back…",
+          "role": ["description"],
+          "audioref": "audio/page1-panel1-description.mp3",
+          "text": "Pepper walks away from the house of the witches of Chaosah with a heavy backpack on her shoulders and Carrot attached to her leg. In the background, the three witches are standing on the front porch, looking sadly at Pepper."
+        }
+      ]
+    },
+    {
+      "imgref": "page1.jpg#xywh=41,693,297,300",
+      "role": ["panel"],
+      "character": ["Cumin"],
+      "children": [
+        {
+          "role": ["description"],
+          "audioref": "audio/page1-panel2-description.mp3",
+          "text": "Cumin looks sadder than the rest of the witches and shakily addresses Pepper."
+        },
+        {
+          "role": ["bubble"],
+          "imgref": "page1.jpg#xywh=209,829,123,118",
+          "text": "But Pepper... Come back...",
           "audioref": "audio/page1-panel2-bubble.mp3"
         }
       ]
     },
     {
-      "imgref": "page1.jpg#xywh=percent:35.5,50.3,60.4,21.5",
+      "imgref": "page1.jpg#xywh=352,693,600,300",
       "role": ["panel"],
       "character": ["Pepper"],
-      "description": {
-        "audioref": "audio/page1-panel3-description.mp3",
-        "text": "Pepper frowns and looks angrily over her shoulder."
-      },
       "children": [
         {
-          "role": ["shoutBubble"],
+          "role": ["description"],
+          "audioref": "audio/page1-panel3-description.mp3",
+          "text": "Pepper frowns and looks angrily over her shoulder. She shouts at the witches, then calms down a little to explain herself."
+        },
+        {
+          "role": ["bubble"],
+          "imgref": "page1.jpg#xywh=356,693,159,87",
           "text": "NO! I'M LEAVING!!",
           "audioref": "audio/page1-panel3-bubble1.mp3"
         },
         {
-          "role": ["speechBubble"],
+          "role": ["bubble"],
+          "imgref": "page1.jpg#xywh=739,875,212,116",
           "text": "You don't teach real witchcraft! I'm going - to the witches of Ah!",
           "audioref": "audio/page1-panel3-bubble2.mp3"
         }
       ]
     },
     {
-      "imgref": "page1.jpg#xywh=percent:4.1,73.5,91.8,22.4",
+      "imgref": "page1.jpg#xywh=41,1019,910,314",
       "role": ["panel"],
       "character": ["Pepper", "Carrot"],
-      "description": {
-        "audioref": "audio/page1-panel4-description.mp3",
-        "text": "Pepper and Carrot fly away from the house on Pepper's broom, making a woosh sound as it reaches dark clouds in the sky."
-      },
       "children": [
         {
-          "role": ["sound"],
-          "text": "Woosh !"
+          "role": ["description"],
+          "audioref": "audio/page1-panel4-description.mp3",
+          "text": "Pepper and Carrot fly away from the house on Pepper's broom, making a woosh sound as it reaches dark clouds in the sky."
         }
       ]
     },
     {
-      "imgref": "page2.jpg#xywh=percent:4.1,4.1,91.8,19.4",
+      "imgref": "page2.jpg#xywh=41,12,910,312",
       "role": ["panel"],
       "character": ["Cayenne", "Cumin", "Thyme"],
-      "description": {
-        "audioref": "audio/page2-panel1-description.mp3",
-        "text": "Cumin looks away, while Cayenne and Thyme stare into the sky."
-      }
-    },
-    {
-      "imgref": "page2.jpg#xywh=percent:4.1,25.2,91.8,26.0",
-      "role": ["panel"],
-      "character": ["Pepper", "Carrot"],
-      "description": {
-        "audioref": "audio/page2-panel2-description.mp3",
-        "text": "Surrounded by dark clouds, Pepper floats on her broom, turning back towards Carrot who's hanging from her backpack."
-      },
       "children": [
         {
-          "role": ["speechBubble"],
+          "role": ["description"],
+          "audioref": "audio/page2-panel1-description.mp3",
+          "text": "Cumin looks away, while Cayenne and Thyme stare into the sky."
+        }
+      ]
+    },
+    {
+      "imgref": "page2.jpg#xywh=41,351,910,353",
+      "role": ["panel"],
+      "character": ["Pepper", "Carrot"],
+      "children": [
+        {
+          "role": ["description"],
+          "audioref": "audio/page2-panel2-description.mp3",
+          "text": "Surrounded by dark clouds, Pepper floats on her broom, turning back towards Carrot who's hanging from her backpack. She says:"
+        },
+        {
+          "role": ["bubble"],
+          "imgref": "page2.jpg#xywh=45,354,215,175",
           "character": ["Pepper"],
           "text": "Alright then, off to the land of the setting moons. Shichimi can tell us how to join the witches of Ah.",
           "audioref": "audio/page2-panel2-bubble1.mp3"
         },
         {
-          "role": ["speechBubble"],
+          "role": ["bubble"],
+          "imgref": "page2.jpg#xywh=724,549,214,131",
           "character": ["Pepper"],
           "text": "Carrot, get out the map and compass: it's too cloudy to see where I'm going",
           "audioref": "audio/page2-panel2-bubble2.mp3"
@@ -94,25 +105,30 @@
       ]
     },
     {
-      "imgref": "page2.jpg#xywh=percent:4.1,52.9,30.1,44.2",
+      "imgref": "page2.jpg#xywh=41,730,298,602",
       "role": ["panel"],
       "character": ["Carrot"],
-      "description": {
-        "audioref": "audio/page2-panel3-description.mp3",
-        "text": "Mouth wide-opened, Carrot opens the backpack, grabs the map with his left paw and the compass with his right paw."
-      }
-    },
-    {
-      "imgref": "page2.jpg#xywh=percent:35.7,52.9,28.7,44.2",
-      "role": ["panel"],
-      "character": ["Pepper", "Carrot"],
-      "description": {
-        "audioref": "audio/page2-panel4-description.mp3",
-        "text": "Pepper looses control over her broom and as they both dive down, the content of her backpack is lost in the sky."
-      },
       "children": [
         {
-          "role": ["shoutBubble"],
+          "role": ["description"],
+          "audioref": "audio/page2-panel3-description.mp3",
+          "text": "Mouth wide open, Carrot opens the backpack, grabs the map with his left paw and the compass with his right paw."
+        }
+      ]
+    },
+    {
+      "imgref": "page2.jpg#xywh=354,730,285,602",
+      "role": ["panel"],
+      "character": ["Pepper", "Carrot"],
+      "children": [
+        {
+          "role": ["description"],
+          "audioref": "audio/page2-panel4-description.mp3",
+          "text": "Pepper loses control over her broom and as they both dive down, the content of her backpack is lost in the sky. She gets anxious and shouts a warning to Carrot."
+        },
+        {
+          "role": ["bubble"],
+          "imgref": "page2.jpg#xywh=359,1087,180,150",
           "character": ["Pepper"],
           "text": "DRATS! Turbulence! HOLD ON!",
           "audioref": "audio/page2-panel4-bubble.mp3"
@@ -120,20 +136,18 @@
       ]
     },
     {
-      "imgref": "page2.jpg#xywh=percent:65.8,52.9,30.1,44.2",
+      "imgref": "page2.jpg#xywh=653,730,298,602",
       "role": ["panel"],
       "character": ["Pepper", "Carrot"],
-      "description": {
-        "audioref": "audio/page2-panel5-description.mp3",
-        "text": "A dark tornado lies in front of them, as thunder strikes mere meters away from the broom."
-      },
       "children": [
         {
-          "role": ["sound"],
-          "text": "BrrOoooOoo!!"
+          "role": ["description"],
+          "audioref": "audio/page2-panel5-description.mp3",
+          "text": "A dark tornado lies in front of them, as thunder strikes mere meters away from the broom."
         },
         {
-          "role": ["shoutBubble"],
+          "role": ["bubble"],
+          "imgref": "page2.jpg#xywh=665,1123,140,92",
           "character": ["Pepper"],
           "text": "Oh no!!!",
           "audioref": "audio/page2-panel5-bubble.mp3"
@@ -141,48 +155,54 @@
       ]
     },
     {
-      "imgref": "page3.jpg#xywh=percent:4.1,4.1,91.8,15.3",
+      "imgref": "page3.jpg#xywh=41,12,910,272",
       "role": ["panel"],
-      "description": {
-        "audioref": "audio/page3-panel1-description.mp3",
-        "text": "They crash into a tropical forest, as the broom snaps in two above the treeline."
-      },
       "children": [
         {
-          "role": ["sound"],
-          "text": "CrrAsh!!"
+          "role": ["description"],
+          "audioref": "audio/page3-panel1-description.mp3",
+          "text": "They crash into a tropical forest, as the broom snaps in two above the treeline."
         }
       ]
     },
     {
-      "imgref": "page3.jpg#xywh=percent:4.1,21.1,91.8,17.0",
+      "imgref": "page3.jpg#xywh=41,312,910,230",
       "role": ["panel"],
       "character": ["Pepper", "Carrot"],
-      "description": {
-        "audioref": "audio/page3-panel2-description.mp3",
-        "text": "As they lay unconscious on a floor made of rocks covered with moss, Carrot dizziliy opens his eyes."
-      }
+      "children": [
+        {
+          "role": ["description"],
+          "audioref": "audio/page3-panel2-description.mp3",
+          "text": "As they lie unconscious on a floor made of rocks covered with moss, Carrot dizzily opens his eyes."
+        }
+      ]
     },
     {
-      "imgref": "page3.jpg#xywh=percent:4.1,39.8,91.8,17.0",
+      "imgref": "page3.jpg#xywh=41,568,910,234",
       "role": ["panel"],
       "character": ["Pepper", "Carrot"],
-      "description": {
-        "audioref": "audio/page3-panel3-description.mp3",
-        "text": "Shocked by this vision, Carrot wakes Pepper up who stares at something from the corner of her eyes."
-      }
+      "children": [
+        {
+          "role": ["description"],
+          "audioref": "audio/page3-panel3-description.mp3",
+          "text": "Shocked by this vision, Carrot wakes Pepper up who stares at something from the corner of her eyes."
+        }
+      ]
     },
     {
-      "imgref": "page3.jpg#xywh=percent:4.1,58.5,91.8,38.6",
+      "imgref": "page3.jpg#xywh=41,828,910,505",
       "role": ["panel"],
       "character": ["Pepper", "Carrot", "Monster"],
-      "description": {
-        "audioref": "audio/page3-panel4-description.mp3",
-        "text": "Now sitting on a floor filled with the bones of other living creatures, Pepper faces a monster who's clearly thinking about them as its next meal."
-      }
+      "children": [
+        {
+          "role": ["description"],
+          "audioref": "audio/page3-panel4-description.mp3",
+          "text": "Now sitting on a floor filled with the bones of other living creatures, Pepper faces a monster who's clearly thinking about them as its next meal."
+        }
+      ]
     },
     {
-      "imgref": "page4.jpg#xywh=percent:4.1,4.1,45.2,20.9",
+      "imgref": "page4.jpg#xywh=41,12,449,326",
       "role": ["panel"],
       "character": ["Pepper", "Monster"],
       "description": {
@@ -191,107 +211,117 @@
       },
       "children": [
         {
-          "role": ["speechBubble"],
+          "role": ["description"],
+          "audioref": "audio/page4-panel1-description.mp3",
+          "text": "Pepper stares into the monster's eyes, mimicking Cayenne with a wheat straw in her hand."
+        },
+        {
+          "role": ["bubble"],
+          "imgref": "page4.jpg#xywh=101,23,146,110",
           "character": ["Pepper"],
-          "text": "Above all, don't panic, Carrot…",
+          "text": "Above all, don't panic, Carrot...",
           "audioref": "audio/page4-panel1-bubble.mp3"
         }
       ]
     },
     {
-      "imgref": "page4.jpg#xywh=percent:50.8,4.1,45.1,20.9",
+      "imgref": "page4.jpgl#xywh=503,12,449,326",
       "role": ["panel"],
       "character": ["Monster"],
-      "description": {
-        "audioref": "audio/page4-panel2-description.mp3",
-        "text": "The monster stares back, no longer looking like much of a threat."
-      }
-    },
-    {
-      "imgref": "page4.jpg#xywh=percent:4.1,26.5,91.8,28.5",
-      "role": ["panel"],
-      "character": ["Pepper", "Monster"],
-      "description": {
-        "audioref": "audio/page4-panel3-description.mp3",
-        "text": "Forehead to forehead, Pepper continues to stare into the monster's eyes as she quotes Cayenne. The monster sweats profusely under this threat."
-      },
       "children": [
         {
-          "role": ["speechBubble"],
+          "role": ["description"],
+          "audioref": "audio/page4-panel2-description.mp3",
+          "text": "The monster stares back, no longer looking like much of a threat."
+        }
+      ]
+    },
+    {
+      "imgref": "page4.jpg#xywh=41,367,910,395",
+      "role": ["panel"],
+      "character": ["Pepper", "Monster"],
+      "children": [
+        {
+          "role": ["description"],
+          "audioref": "audio/page4-panel3-description.mp3",
+          "text": "Forehead to forehead, Pepper continues to stare into the monster's eyes. The monster sweats profusely under this threat. Pepper does her best impression of Cayenne."
+        },
+        {
+          "role": ["bubble"],
           "character": ["Pepper", "Cayenne"],
-          "text": "\"A good dark stare is worth a dozen useless curses! … Stare them down. Dominate them!\"",
+          "text": "\"A good dark stare is worth a dozen useless curses! ... Stare them down. Dominate them!\"",
           "audioref": "audio/page4-panel3-bubble.mp3"
         }
       ]
     },
     {
-      "imgref": "page4.jpg#xywh=percent:4.1,56.5,91.8,40.6",
+      "imgref": "page4.jpg#xywh=41,787,910,546",
       "role": ["panel"],
       "character": ["Pepper", "Carrot", "Monster"],
-      "description": {
-        "audioref": "audio/page4-panel4-description.mp3",
-        "text": "Scratching her head as she speaks, Pepper holds Carrot in her arms. In the background, the monster runs away while crying."
-      },
       "children": [
         {
-          "role": ["sound"],
-          "character": ["Monster"],
-          "text": "Wah!! Aah!!"
+          "role": ["description"],
+          "audioref": "audio/page4-panel4-description.mp3",
+          "text": "Scratching her head as she speaks, Pepper holds Carrot in her arms. In the background, the monster runs away while crying. Pepper talks to Carrot and herself."
         },
         {
-          "role": ["speechBubble"],
+          "role": ["bubble"],
+          "imgref": "page4.jpg#xywh=249,800,236,131",
           "character": ["Pepper"],
-          "text": "Personally, I would've preferred to learn a few good attack spells; but anyway…",
+          "text": "Personally, I would've preferred to learn a few good attack spells; but anyway...",
           "audioref": "audio/page4-panel4-bubble1.mp3"
         },
         {
-          "role": ["speechBubble"],
+          "role": ["bubble"],
+          "imgref": "page4.jpg#xywh=755,1065,190,180",
           "character": ["Pepper"],
-          "text": "shoot… no more broom or equipment, this is going to be a long trip…",
+          "text": "shoot... no more broom or equipment, this is going to be a long trip...",
           "audioref": "audio/page4-panel4-bubble2.mp3"
         }
       ]
     },
     {
-      "imgref": "page5.jpg#xywh=percent:4.1,4.1,91.8,18.5",
+      "imgref": "page5.jpgxywh=41,12,910,293",
       "role": ["panel"],
-      "description": {
-        "audioref": "audio/page5-panel1-description.mp3",
-        "text": "The desert stretches across the horizon. From this perspective, Pepper and Carrot look like two small figures. The land is mostly barren, but a few plants are visible across the dunes."
-      }
-    },
-    {
-      "imgref": "page5.jpg#xywh=percent:4.1,24.4,45.9,38.0",
-      "role": ["panel"],
-      "description": {
-        "audioref": "audio/page5-panel2-description.mp3",
-        "text": "Carrot holds his paws on his belly, as his empty stomach makes a sound. Pepper wipes the sweat from her forehead as she leans on a large stick."
-      },
       "children": [
         {
-          "role": ["sound"],
-          "character": ["Carrot"],
-          "text": "Groo"
+          "role": ["description"],
+          "audioref": "audio/page5-panel1-description.mp3",
+          "text": "The desert stretches across the horizon. From this perspective, Pepper and Carrot look like two small figures. The land is mostly barren, but a few plants are visible across the dunes."
+        }
+      ]
+    },
+    {
+      "imgref": "page5.jpg#xywh=41,334,462,516",
+      "role": ["panel"],
+      "children": [
+        {
+          "role": ["description"],
+          "audioref": "audio/page5-panel2-description.mp3",
+          "text": "Carrot holds his paws on his belly, as his empty stomach makes a sound. Pepper wipes the sweat from her forehead as she leans on a large stick and says something to Carrot."
         },
         {
-          "role": ["speechBubble"],
+          "role": ["bubble"],
+          "imgref": "page5.jpg#xywh=292,647,203,188",
           "character": ["Pepper"],
-          "text": "I'm totally worn out too Carrot… And it's been days since we've eaten anything.",
+          "text": "I'm totally worn out too Carrot... And it's been days since we've eaten anything.",
           "audioref": "audio/page5-panel2-bubble.mp3"
         }
       ]
     },
     {
-      "imgref": "page5.jpg#xywh=percent:51.8,24.4,44.1,38.0",
+      "imgref": "page5.jpg#xywh=517,334,435,516",
       "role": ["panel"],
       "character": ["Pepper"],
-      "description": {
-        "audioref": "audio/page5-panel3-description.mp3",
-        "text": "Staring at a plant that looks like a giant radish, Pepper makes her best impression of Cumin."
-      },
       "children": [
         {
-          "role": ["speechBubble"],
+          "role": ["description"],
+          "audioref": "audio/page5-panel3-description.mp3",
+          "text": "Staring at a plant that looks like a giant radish, Pepper makes her best impression of Cumin."
+        },
+        {
+          "role": ["bubble"],
+          "imgref": "page5.jpg#xywh=519,335,431,133",
           "character": ["Pepper", "Cumin"],
           "text": "\"To know the edible plants is to know where to find ready-made potions against hunger!\"",
           "audioref": "audio/page5-panel3-bubble.mp3"
@@ -299,127 +329,146 @@
       ]
     },
     {
-      "imgref": "page5.jpg#xywh=percent:4.1,64.3,91.8,31.6",
+      "imgref": "page5.jpg#xywh=41,876,910,457",
       "role": ["panel"],
       "character": ["Pepper", "Carrot"],
-      "description": {
-        "audioref": "audio/page5-panel4-description.mp3",
-        "text": "Sitting on the floor, Pepper and Carrot are both eating these giant radishes, looking hardly impressed by their meal."
-      },
       "children": [
         {
-          "role": ["speechBubble"],
+          "role": ["description"],
+          "audioref": "audio/page5-panel4-description.mp3",
+          "text": "Sitting on the floor, Pepper and Carrot are both eating these giant radishes, looking hardly impressed by their meal."
+        },
+        {
+          "role": ["bubble"],
+          "imgref": "page5.jpg#xywh=195,921,268,142",
           "character": ["Pepper"],
-          "text": "But real potions?… If only she had taught me a single one!",
+          "text": "But real potions?... If only she had taught me a single one!",
           "audioref": "audio/page5-panel4-bubble.mp3"
         }
       ]
     },
     {
-      "imgref": "page6.jpg#xywh=percent:4.1,4.1,91.8,29.5",
+      "imgref": "page6.jpg#xywh=41,12,910,449",
       "role": ["panel"],
       "character": ["Pepper", "Carrot"],
-      "description": {
-        "audioref": "audio/page6-panel1-description.mp3",
-        "text": "In a different land, Pepper and Carrot arrive at a crossroad in the middle of the night. With eight different potential directions, Pepper points towards one of them."
-      }
-    },
-    {
-      "imgref": "page6.jpg#xywh=percent:4.1,35.6,23.0,29.0",
-      "role": ["panel"],
-      "character": ["Pepper"],
-      "description": {
-        "audioref": "audio/page6-panel2-description.mp3",
-        "text": "Pepper stares into a brightly lit sky full of stars."
-      }
-    },
-    {
-      "imgref": "page6.jpg#xywh=percent:29.1,35.6,66.8,29.0",
-      "role": ["panel"],
-      "character": ["Pepper", "Carrot"],
-      "description": {
-        "audioref": "audio/page6-panel3-description.mp3",
-        "text": "Pepper and Carrot are both holding walking sticks. From the look of Pepper's hair and clothes, the toil of their trip can be seen. Pepper makes her best impression of something that Thyme would typically say."
-      },
       "children": [
         {
-          "role": ["speechBubble"],
+          "role": ["description"],
+          "audioref": "audio/page6-panel1-description.mp3",
+          "text": "In a different land, Pepper and Carrot arrive at a crossroad in the middle of the night. With eight different potential directions, Pepper points towards one of them."
+        }
+      ]
+    },
+    {
+      "imgref": "page6.jpg#xywh=41,489,231,395",
+      "role": ["panel"],
+      "character": ["Pepper"],
+      "children": [
+        {
+          "role": ["description"],
+          "audioref": "audio/page6-panel2-description.mp3",
+          "text": "Pepper stares into a brightly lit sky full of stars."
+        }
+      ]
+    },
+    {
+      "imgref": "page6.jpg#xywh=285,489,666,395",
+      "role": ["panel"],
+      "character": ["Pepper", "Carrot"],
+      "children": [
+        {
+          "role": ["description"],
+          "audioref": "audio/page6-panel3-description.mp3",
+          "text": "Pepper and Carrot are both holding walking sticks. From the look of Pepper's hair and clothes, the toil of their trip can be seen. Pepper first does her best impression of Thyme, then answers in her own voice."
+        },
+        {
+          "role": ["bubble"],
+          "imgref": "page6.jpg#xywh=290,489,409,144",
           "character": ["Pepper", "Thyme"],
           "text": "\"A true witch of Chaosah needs neither compass nor map. A starry sky will suffice\"",
           "audioref": "audio/page6-panel3-bubble1.mp3"
         },
         {
-          "role": ["speechBubble"],
+          "role": ["bubble"],
+          "imgref": "page6.jpg#xywh=707,600,229,99",
           "character": ["Pepper"],
-          "text": "… I would've preferred a real course in divination!",
+          "text": "... I would've preferred a real course in divination!",
           "audioref": "audio/page6-panel3-bubble2.mp3"
         }
       ]
     },
     {
-      "imgref": "page6.jpg#xywh=percent:4.1,66.6,45.9,29.3",
-      "character": ["Pepper", "Carrot"],
-      "description": {
-        "audioref": "audio/page6-panel4-description1.mp3",
-        "text": "In a land where three moons can be seen in the sky, Pepper drops her walking stick and points excitedly in front of her, waving hello with her other hand."
-      },
+      "imgref": "page6.jpg#xywh=41,912,910,421",
+      "character": ["Pepper", "Carrot", "Shichimi", "Two-tailed fox companion"],
       "children": [
         {
-          "role": ["speechBubble"],
+          "role": ["description"],
+          "audioref": "audio/page6-panel4-description1.mp3",
+          "text": "In a land where three moons can be seen in the sky, Pepper drops her walking stick and points excitedly in front of her, waving hello with her other hand as she addresses Carrot."
+        },
+        {
+          "role": ["bubble"],
+          "imgref": "page6.jpg#xywh=83,912,239,111",
           "character": ["Pepper"],
           "text": "Cheer up Carrot! Look, we've arrived!",
           "audioref": "audio/page6-panel4-bubble.mp3"
+        },
+        {
+          "role": ["description"],
+          "audioref": "audio/page6-panel4-description2.mp3",
+          "text": "Shichimi waves back with both hands. In the background, we can see temples half hanging in the sky, with waterfalls dropping from these pieces of land."
         }
       ]
     },
     {
-      "imgref": "page6.jpg#xywh=percent:50.0,66.6,45.9,29.3",
-      "character": ["Pepper", "Carrot", "Shichimi", "Two-tailed fox companion"],
-      "description": {
-        "audioref": "audio/page6-panel4-description2.mp3",
-        "text": "Shichimi waves back with both hands. In the background, we can see temples half hanging in the sky, with waterfalls dropping from these pieces of land."
-      }
-    },
-    {
-      "imgref": "page7.jpg#xywh=percent:4.1,4.1,91.8,28.0",
+      "imgref": "page7.jpg#xywh=41,12,910,411",
       "role": ["panel"],
       "character": ["Pepper", "Carrot", "Shichimi", "Two-tailed fox companion"],
-      "description": {
-        "audioref": "audio/page7-panel1-description.mp3",
-        "text": "Pepper, Shichimi and their companions are all sitting in the grass, enjoying a cup of hot tea while chatting."
-      },
       "children": [
         {
-          "role": ["speechBubble"],
+          "role": ["description"],
+          "audioref": "audio/page7-panel1-description.mp3",
+          "text": "Pepper, Shichimi and their companions are all sitting in the grass, enjoying a cup of hot tea while chatting. Pepper finishes telling her story, and Shichimi replies."
+        },
+        {
+          "role": ["bubble"],
+          "imgref": "page7.jpg#xywh=169,16,279,103",
           "character": ["Pepper"],
-          "text": "… so there you are. Now you know the whole story.",
+          "text": "... so there you are. Now you know the whole story.",
           "audioref": "audio/page7-panel1-bubble1.mp3"
         },
         {
-          "role": ["speechBubble"],
+          "role": ["bubble"],
+          "imgref": "page7.jpg#xywh=377,126,267,106",
           "character": ["Shichimi"],
-          "text": "… and you tell me that you're here because they haven't taught you anything?",
+          "text": "... and you tell me that you're here because they haven't taught you anything?",
           "audioref": "audio/page7-panel1-bubble2.mp3"
         }
       ]
     },
     {
-      "imgref": "page7.jpg#xywh=percent:14.0,33.5,72.0,15.5",
+      "imgref": "page7.jpg#xywh=120,446,749,217",
       "role": ["panel"],
       "character": ["Pepper", "Carrot"],
-      "description": {
-        "audioref": "audio/page7-panel2-description.mp3",
-        "text": "Pepper and Carrot look back in astonishment, suddenly realizing that they couldn't have accomplished what they did without the lessons learned in Chaosah."
-      }
+      "children": [
+        {
+          "role": ["description"],
+          "audioref": "audio/page7-panel2-description.mp3",
+          "text": "Pepper and Carrot look back in astonishment, suddenly realizing that they couldn't have accomplished what they did without the lessons learned in Chaosah."
+        }
+      ]
     },
     {
-      "imgref": "page7.jpg#xywh=percent:4.1,50.5,91.8,45.5",
+      "imgref": "page7.jpg#xywh=41,691,910,642",
       "role": ["panel"],
       "character": ["Pepper", "Carrot", "Cayenne", "Cumin", "Thyme"],
-      "description": {
-        "audioref": "audio/page7-panel3-description.mp3",
-        "text": "Back in Chaosah, Pepper and Carrot hug all three witches on the front porch of their house. A happy ending for everyone, especially the three witches who can barely contain their surprise."
-      }
+      "children": [
+        {
+          "role": ["description"],
+          "audioref": "audio/page7-panel3-description.mp3",
+          "text": "Back in Chaosah, Pepper and Carrot hug all three witches on the front porch of their house. A happy ending for everyone, especially the three witches who can barely contain their surprise."
+        }
+      ]
     }
   ]
 }

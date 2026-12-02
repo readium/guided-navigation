@@ -55,8 +55,11 @@
           },
           "minItems": 1
         },
-        "description" : {
-          "$ref": "description.schema.json"
+        "description": {
+          "type": "name"
+        },
+        "description": {
+          "type": "string"
         }
       },
       "anyOf": [
