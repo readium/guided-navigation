@@ -97,9 +97,10 @@
       ]
     },
     {
+      "description": "Any valid URI for roles that are not registered",
       "type": "string",
       "format": "uri",
-      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*:"
+      "pattern": "^[a-zA-Z][a-zA-Z0-9+.-]*:[^\\s]+$"
     }
   ]
 }

@@ -63,7 +63,9 @@
         }
       },
       "patternProperties": {
-        "^[A-Za-z][A-Za-z0-9+.-]*:": true
+        "^[a-zA-Z][a-zA-Z0-9+.-]*:[^\\s]+$": {
+          "description": "Any valid value type for URI extension keys"
+        }
       },
       "additionalProperties": false,
       "anyOf": [
