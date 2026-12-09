@@ -99,6 +99,17 @@ Roles are inherited from multiple specifications such as [HTML](https://html.spe
 
 The full list of supported roles is available at: <https://readium.org/guided-navigation/roles>
 
+Roles that are not registered in this list <strong class="rfc">must</strong> use a URI. Reading applications <strong class="rfc">must</strong> ignore roles they do not understand.
+
+*Example 3: A Guided Navigation Object using a role that is not registered*
+
+```json
+{
+  "textref": "chapter1.html#recipe",
+  "role": ["section", "https://example.com/guided/recipe"]
+}
+```
+
 Roles <strong class="rfc">should</strong> be used by reading applications to implement skippability (based on user preferences, some items could be skipped) and escapability (allowing users to escape from the current context, for example escaping from the content of a table to go back to the main text).
 
 ## 4. Media Fragments
@@ -115,7 +126,7 @@ Temporal fragments follow the [temporal dimension](https://www.w3.org/TR/media-f
 | `t=start` | From `start` to the end of the resource. | `chapter1.mp3#t=20` |
 | `t=,end` | From the beginning of the resource to `end`. | `chapter1.mp3#t=,28` |
 
-*Example 3: Audio fragments*
+*Example 4: Audio fragments*
 
 ```json
 {
@@ -145,7 +156,7 @@ Spatial fragments follow the [spatial dimension](https://www.w3.org/TR/media-fra
 | `xywh=percent:x,y,w,h` | A rectangle in percentages of the image's width and height. | `page1.jpg#xywh=percent:10,10,20,20` |
 | `xywh=x,y,w,h` | A rectangle in pixels. | `page1.jpg#xywh=160,120,320,240` |
 
-*Example 4: Image fragments*
+*Example 5: Image fragments*
 
 ```json
 {
@@ -175,7 +186,7 @@ For HTML and XHTML resources, `textref` can use the following fragments, on thei
 
 `#css()` selectors relying on the position of an element, as well as `#domrange()` fragments, are only accurate against the resource as it was when they were generated.
 
-*Example 5: Text fragments*
+*Example 6: Text fragments*
 
 ```json
 {
@@ -209,7 +220,7 @@ For HTML and XHTML resources, `textref` can use the following fragments, on thei
 | `ssml` | Contains an SSML representation of the text. | SSML |
 
 
-*Example 6: Text representation with both plain text and SSML*
+*Example 7: Text representation with both plain text and SSML*
 
 ```json
 {
@@ -232,7 +243,7 @@ The following extensions are currently registered:
 | --------- | ----------- |
 | [Table Extension](extensions/table.md) | `colspan` and `rowspan` for cells and headers spanning multiple columns or rows. |
 
-*Example 7: A Guided Navigation Object using a property that is not registered*
+*Example 8: A Guided Navigation Object using a property that is not registered*
 
 ```json
 {

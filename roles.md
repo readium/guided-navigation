@@ -1,5 +1,7 @@
 # Roles
 
+This document is the registry of roles for Guided Navigation Objects. Roles that are not registered here <strong class="rfc">must</strong> use a URI.
+
 ## Inherited from HTML and/or ARIA
 
 | Role | EPUB type equivalent | ARIA role | HTML element | Definition |
