@@ -35,8 +35,8 @@ A Guided Navigation Document <strong class="rfc">must</strong> be identified usi
 
 Each Guided Navigation Object <strong class="rfc">must</strong> either contain:
 
-- a `children` object containg at least one Guided Navigation Object
-- or one or more of the following properties: `audioref`, `imgref` `text`, `textref` or `videoref`
+- a `children` object containing at least one Guided Navigation Object
+- or one or more of the following properties: `audioref`, `imgref`, `text`, `textref` or `videoref`
 
 Guided Navigations Objects <strong class="rfc">should</strong> include one or more values for `role`.
 
@@ -53,7 +53,7 @@ Guided Navigations Objects <strong class="rfc">should</strong> include one or mo
 | `text`  | Textual equivalent of the resources or fragment of the resources referenced by the current Guided Navigation Object. | String or Text Object |
 | `textref`  | References a textual resource or a fragment of it. | URI reference |
 | `videoref`  | References a video resource or a fragment of it. | URI reference |
-| `role`     | Convey the structural semantics of a publication | Array of [roles](#4-roles) |
+| `role`     | Convey the structural semantics of a publication | Array of [roles](#3-roles) |
 
 ## 2. Relationship to the Readium Web Publication Manifest
 
@@ -105,20 +105,102 @@ Roles <strong class="rfc">should</strong> be used by reading applications to imp
 
 ## 4. Media Fragments
 
-> [!NOTE]
-> The following media fragments have been identified as potential candidates for fragments in `audioref`, `imgref`, `textref` and `videoref`:
-> 
->**Audio**: <https://www.w3.org/TR/media-frags/#naming-time>
->
->**Images:** <https://www.w3.org/TR/media-frags/#naming-space>
->
->**Text:**
->  
-> - Fragment ID: `#identifier` 
-> - Text fragments: <https://wicg.github.io/scroll-to-text-fragment/>
-> 
-> There are a number of open issues that relate to media fragments:
+`audioref`, `imgref`, `textref` and `videoref` are URI references, which may include a fragment identifier. As for [fragments in Readium Locators](https://readium.org/architecture/models/locators/#fragments), these fragments are media-specific.
 
+### 4.1. Audio and video
+
+Temporal fragments follow the [temporal dimension](https://www.w3.org/TR/media-frags/#naming-time) syntax of [Media Fragments URI 1.0](https://www.w3.org/TR/media-frags/).
+
+| Syntax | Description | Example |
+| ------ | ----------- | ------- |
+| `t=start,end` | From `start` to `end`. | `chapter1.mp3#t=20,28` |
+| `t=start` | From `start` to the end of the resource. | `chapter1.mp3#t=20` |
+| `t=,end` | From the beginning of the resource to `end`. | `chapter1.mp3#t=,28` |
+
+*Example 3: Audio fragments*
+
+```json
+{
+  "guided": [
+    {
+      "audioref": "chapter1.mp3#t=,20",
+      "role": ["paragraph"]
+    },
+    {
+      "audioref": "chapter1.mp3#t=20,28",
+      "role": ["paragraph"]
+    },
+    {
+      "audioref": "chapter1.mp3#t=28",
+      "role": ["paragraph"]
+    }
+  ]
+}
+```
+
+### 4.2. Images
+
+Spatial fragments follow the [spatial dimension](https://www.w3.org/TR/media-frags/#naming-space) syntax of [Media Fragments URI 1.0](https://www.w3.org/TR/media-frags/).
+
+| Syntax | Description | Example |
+| ------ | ----------- | ------- |
+| `xywh=percent:x,y,w,h` | A rectangle in percentages of the image's width and height. | `page1.jpg#xywh=percent:10,10,20,20` |
+| `xywh=x,y,w,h` | A rectangle in pixels. | `page1.jpg#xywh=160,120,320,240` |
+
+*Example 4: Image fragments*
+
+```json
+{
+  "guided": [
+    {
+      "imgref": "page1.jpg#xywh=percent:0,0,100,40",
+      "role": ["panel"]
+    },
+    {
+      "imgref": "page1.jpg#xywh=0,480,800,720",
+      "role": ["panel"]
+    }
+  ]
+}
+```
+
+### 4.3. Text
+
+For HTML and XHTML resources, `textref` can use the following fragments, on their own or combined:
+
+| Syntax | Description | Specification |
+| ------ | ----------- | ------------- |
+| `#identifier` | The element whose `id` is `identifier`. | [HTML](https://html.spec.whatwg.org/multipage/browsing-the-web.html#the-indicated-part-of-the-document) |
+| `#css(selector)` | The element matched by a percent-encoded CSS Selector. | [`cssSelector`](https://readium.org/architecture/models/locators/extensions/html.html) |
+| `#domrange(json)` | A range of text, as a percent-encoded JSON `domRange` Object. | [`domRange` Object](https://readium.org/architecture/models/locators/extensions/html.html#the-domrange-object) |
+| `#:~:text=directive` | A range of text matched by a text directive. | [URL Fragment Text Directives](https://wicg.github.io/scroll-to-text-fragment/) |
+
+`#css()` selectors relying on the position of an element, as well as `#domrange()` fragments, are only accurate against the resource as it was when they were generated.
+
+*Example 5: Text fragments*
+
+```json
+{
+  "guided": [
+    {
+      "textref": "chapter1.html#par1",
+      "role": ["paragraph"]
+    },
+    {
+      "textref": "chapter1.html#domrange(%7B%22start%22%3A%7B%22cssSelector%22%3A%22%23par2%22%2C%22textNodeIndex%22%3A0%2C%22charOffset%22%3A18%7D%2C%22end%22%3A%7B%22cssSelector%22%3A%22%23par2%22%2C%22textNodeIndex%22%3A2%2C%22charOffset%22%3A41%7D%7D)",
+      "role": ["paragraph"]
+    },
+    {
+      "textref": "chapter1.html#css(section.chapter%20%3E%20p%3Anth-child(3))",
+      "role": ["paragraph"]
+    },
+    {
+      "textref": "chapter1.html#:~:text=It%20is%20a%20truth,want%20of%20a%20wife",
+      "role": ["paragraph"]
+    }
+  ]
+}
+```
 
 ## 5. Text
 
@@ -129,7 +211,7 @@ Roles <strong class="rfc">should</strong> be used by reading applications to imp
 | `ssml` | Contains an SSML representation of the text. | SSML |
 
 
-*Example 3: Text representation with both plain text and SSML*
+*Example 6: Text representation with both plain text and SSML*
 
 ```json
 {
