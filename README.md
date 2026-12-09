@@ -45,11 +45,9 @@ Guided Navigations Objects <strong class="rfc">should</strong> include one or mo
 | ---- | ----------- | ------ |
 | `audioref` | References an audio resource or a fragment of it. | URI reference |
 | `children` | Items that are children of the containing Guided Navigation Object. | Guided Navigation Objects |
-| `colspan` | Number of columns spanned by a `cell`, `columnheader` or `rowheader`, mirroring HTML's `colspan` attribute. Defaults to 1 and must not be present on any other role. | Integer (≥ 1) |
 | `description`  | Accessible description, as defined by [Accessible Name and Description Computation 1.2](https://www.w3.org/TR/accname-1.2/). | String |
 | `imgref` | References an image or a fragment of it. | URI reference |
 | `name`  | Accessible name, as defined by [Accessible Name and Description Computation 1.2](https://www.w3.org/TR/accname-1.2/). | String |
-| `rowspan` | Number of rows spanned by a `cell`, `columnheader` or `rowheader`, mirroring HTML's `rowspan` attribute. Defaults to 1 and must not be present on any other role. | Integer (≥ 1) |
 | `text`  | Textual equivalent of the resources or fragment of the resources referenced by the current Guided Navigation Object. | String or Text Object |
 | `textref`  | References a textual resource or a fragment of it. | URI reference |
 | `videoref`  | References a video resource or a fragment of it. | URI reference |
@@ -223,6 +221,28 @@ For HTML and XHTML resources, `textref` can use the following fragments, on thei
     }
 }
 ```
+
+## 6. Extensibility
+
+Additional properties <strong class="rfc">may</strong> also be included in a Guided Navigation Object, using an extension officially registered on this repository or a URI.
+
+The following extensions are currently registered:
+
+| Extension | Description |
+| --------- | ----------- |
+| [Table Extension](extensions/table.md) | `colspan` and `rowspan` for cells and headers spanning multiple columns or rows. |
+
+*Example 7: A Guided Navigation Object using a property that is not registered*
+
+```json
+{
+  "textref": "chapter1.html#par1",
+  "role": ["paragraph"],
+  "https://example.com/guided/readingLevel": 3
+}
+```
+
+Reading applications <strong class="rfc">must</strong> ignore properties they do not understand.
 
 ## Appendix A - JSON Schema
 
