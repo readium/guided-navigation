@@ -235,7 +235,7 @@ For HTML and XHTML resources, `textref` can use the following fragments, on thei
 
 ## 6. Extensibility
 
-Additional properties <strong class="rfc">may</strong> also be included in a Guided Navigation Object, using an extension officially registered on this repository or a URI.
+Additional properties <strong class="rfc">may</strong> also be included in a Guided Navigation Object. Their names <strong class="rfc">must</strong> be URIs, including for extensions registered on this repository.
 
 The following extensions are currently registered:
 

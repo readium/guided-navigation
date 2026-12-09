@@ -439,7 +439,7 @@
       "role": ["tableBody"],
       "children": [
         { "role": ["row"], "children": [
-          { "role": ["rowheader"], "rowspan": 2, "text": "Bakery" },
+          { "role": ["rowheader"], "https://readium.org/guided-navigation/extensions/table#rowspan": 2, "text": "Bakery" },
           { "role": ["cell"], "text": "Donuts" },
           { "role": ["cell"], "text": "12" }
         ]},
@@ -453,7 +453,7 @@
       "role": ["tableFooter"],
       "children": [
         { "role": ["row"], "children": [
-          { "role": ["cell"], "colspan": 3, "text": "No stock movement reported for Produce this week." }
+          { "role": ["cell"], "https://readium.org/guided-navigation/extensions/table#colspan": 3, "text": "No stock movement reported for Produce this week." }
         ]}
       ]
     }
